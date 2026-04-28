@@ -1,0 +1,501 @@
+date,page,source,keyword,sessions,bounce_rate,avg_session_duration,conversions
+2024-01-01,Landing Page,Direct,buy cricket bat,78,0.58,429,2
+2024-01-02,Contact,Referral,seo tips,526,0.55,317,44
+2024-01-03,Product,Referral,fitness guide,367,0.26,317,2
+2024-01-04,Contact,Organic,best pads,294,0.48,409,26
+2024-01-05,Contact,Direct,buy cricket bat,797,0.35,255,49
+2024-01-06,Blog,Organic,seo tips,746,0.49,40,42
+2024-01-07,Product,Social,marketing strategy,321,0.34,39,39
+2024-01-08,Product,Social,fitness guide,489,0.79,300,37
+2024-01-09,Product,Organic,buy cricket bat,797,0.32,302,32
+2024-01-10,Contact,Referral,buy cricket bat,288,0.87,453,27
+2024-01-11,Landing Page,Referral,best pads,426,0.49,431,0
+2024-01-12,Product,Organic,best pads,315,0.79,212,7
+2024-01-13,Contact,Organic,marketing strategy,975,0.64,486,36
+2024-01-14,Blog,Social,marketing strategy,970,0.71,182,31
+2024-01-15,Landing Page,Referral,seo tips,408,0.74,344,47
+2024-01-16,Blog,Organic,seo tips,389,0.55,363,42
+2024-01-17,Landing Page,Social,marketing strategy,438,0.58,153,36
+2024-01-18,Contact,Referral,marketing strategy,626,0.56,143,3
+2024-01-19,Home,Direct,fitness guide,738,0.61,307,29
+2024-01-20,Landing Page,Social,best pads,52,0.22,443,5
+2024-01-21,Blog,Referral,seo tips,478,0.48,497,45
+2024-01-22,Contact,Referral,best pads,191,0.62,242,18
+2024-01-23,Landing Page,Social,best pads,425,0.62,201,31
+2024-01-24,Home,Direct,marketing strategy,719,0.76,317,8
+2024-01-25,Home,Social,fitness guide,373,0.66,464,11
+2024-01-26,Product,Referral,buy cricket bat,195,0.89,203,10
+2024-01-27,Product,Organic,fitness guide,342,0.4,142,45
+2024-01-28,Blog,Organic,fitness guide,714,0.45,405,15
+2024-01-29,Landing Page,Social,best pads,481,0.47,434,0
+2024-01-30,Landing Page,Referral,fitness guide,754,0.53,151,44
+2024-01-31,Product,Organic,seo tips,998,0.79,61,20
+2024-02-01,Landing Page,Referral,best pads,634,0.37,251,29
+2024-02-02,Landing Page,Social,seo tips,448,0.74,148,12
+2024-02-03,Home,Organic,buy cricket bat,866,0.48,68,33
+2024-02-04,Product,Referral,best pads,938,0.62,297,3
+2024-02-05,Contact,Organic,buy cricket bat,393,0.64,262,27
+2024-02-06,Product,Social,best pads,189,0.46,460,37
+2024-02-07,Contact,Referral,marketing strategy,236,0.56,47,30
+2024-02-08,Home,Organic,fitness guide,854,0.49,178,26
+2024-02-09,Blog,Social,marketing strategy,110,0.25,426,4
+2024-02-10,Landing Page,Organic,buy cricket bat,988,0.51,178,24
+2024-02-11,Home,Organic,fitness guide,429,0.27,155,2
+2024-02-12,Landing Page,Direct,best pads,759,0.48,421,32
+2024-02-13,Blog,Direct,fitness guide,856,0.62,331,3
+2024-02-14,Blog,Social,seo tips,489,0.61,389,24
+2024-02-15,Home,Direct,fitness guide,368,0.66,267,19
+2024-02-16,Blog,Social,seo tips,351,0.27,164,33
+2024-02-17,Contact,Direct,fitness guide,393,0.66,180,25
+2024-02-18,Blog,Organic,seo tips,60,0.42,265,4
+2024-02-19,Landing Page,Social,buy cricket bat,111,0.48,253,34
+2024-02-20,Landing Page,Social,marketing strategy,894,0.8,232,27
+2024-02-21,Landing Page,Organic,best pads,275,0.21,285,28
+2024-02-22,Landing Page,Social,fitness guide,202,0.61,115,8
+2024-02-23,Contact,Social,marketing strategy,760,0.62,179,37
+2024-02-24,Product,Direct,best pads,613,0.48,264,49
+2024-02-25,Home,Social,best pads,821,0.37,374,5
+2024-02-26,Landing Page,Referral,seo tips,620,0.36,51,18
+2024-02-27,Blog,Organic,buy cricket bat,633,0.82,377,43
+2024-02-28,Landing Page,Direct,buy cricket bat,709,0.51,314,10
+2024-02-29,Blog,Direct,marketing strategy,910,0.43,298,1
+2024-03-01,Blog,Referral,buy cricket bat,624,0.51,495,46
+2024-03-02,Landing Page,Organic,fitness guide,359,0.67,287,43
+2024-03-03,Contact,Organic,buy cricket bat,934,0.3,58,43
+2024-03-04,Blog,Direct,marketing strategy,292,0.51,242,8
+2024-03-05,Blog,Social,buy cricket bat,542,0.61,492,20
+2024-03-06,Landing Page,Direct,fitness guide,415,0.86,465,23
+2024-03-07,Blog,Organic,seo tips,379,0.38,312,33
+2024-03-08,Blog,Referral,marketing strategy,156,0.45,79,21
+2024-03-09,Landing Page,Direct,seo tips,275,0.47,124,2
+2024-03-10,Landing Page,Organic,seo tips,874,0.62,492,11
+2024-03-11,Home,Direct,seo tips,267,0.45,436,27
+2024-03-12,Contact,Social,best pads,986,0.57,117,29
+2024-03-13,Contact,Direct,best pads,802,0.75,73,25
+2024-03-14,Blog,Direct,seo tips,555,0.69,490,47
+2024-03-15,Contact,Organic,marketing strategy,308,0.51,307,20
+2024-03-16,Blog,Organic,fitness guide,937,0.8,200,27
+2024-03-17,Home,Organic,fitness guide,823,0.59,450,25
+2024-03-18,Landing Page,Direct,buy cricket bat,566,0.58,218,32
+2024-03-19,Landing Page,Social,marketing strategy,822,0.22,382,20
+2024-03-20,Landing Page,Referral,best pads,103,0.89,213,34
+2024-03-21,Contact,Referral,seo tips,96,0.29,32,33
+2024-03-22,Home,Organic,buy cricket bat,776,0.36,220,40
+2024-03-23,Contact,Organic,fitness guide,738,0.24,147,46
+2024-03-24,Contact,Direct,best pads,570,0.65,48,17
+2024-03-25,Home,Referral,best pads,148,0.36,52,10
+2024-03-26,Home,Organic,seo tips,69,0.33,442,22
+2024-03-27,Home,Social,fitness guide,939,0.26,59,47
+2024-03-28,Home,Social,marketing strategy,802,0.27,324,21
+2024-03-29,Landing Page,Organic,best pads,622,0.61,137,16
+2024-03-30,Product,Organic,seo tips,940,0.68,396,4
+2024-03-31,Product,Referral,marketing strategy,539,0.48,310,43
+2024-04-01,Home,Referral,fitness guide,468,0.54,157,10
+2024-04-02,Product,Direct,best pads,739,0.68,258,29
+2024-04-03,Product,Referral,marketing strategy,899,0.21,140,14
+2024-04-04,Home,Social,marketing strategy,111,0.43,165,26
+2024-04-05,Product,Social,marketing strategy,194,0.88,391,34
+2024-04-06,Contact,Organic,best pads,265,0.61,215,32
+2024-04-07,Blog,Referral,best pads,52,0.38,173,19
+2024-04-08,Blog,Direct,buy cricket bat,209,0.57,101,15
+2024-04-09,Home,Social,fitness guide,788,0.44,158,33
+2024-04-10,Landing Page,Social,seo tips,830,0.57,393,1
+2024-04-11,Home,Direct,marketing strategy,169,0.29,290,34
+2024-04-12,Landing Page,Direct,buy cricket bat,942,0.29,32,39
+2024-04-13,Blog,Social,seo tips,138,0.3,478,27
+2024-04-14,Home,Social,buy cricket bat,378,0.86,417,46
+2024-04-15,Contact,Direct,best pads,629,0.71,133,38
+2024-04-16,Product,Social,marketing strategy,959,0.31,253,5
+2024-04-17,Landing Page,Organic,seo tips,406,0.33,349,8
+2024-04-18,Product,Organic,seo tips,659,0.71,391,19
+2024-04-19,Product,Direct,seo tips,316,0.31,383,0
+2024-04-20,Home,Referral,seo tips,666,0.36,39,7
+2024-04-21,Product,Direct,seo tips,372,0.87,434,22
+2024-04-22,Contact,Direct,buy cricket bat,684,0.38,413,2
+2024-04-23,Product,Referral,marketing strategy,590,0.66,331,3
+2024-04-24,Home,Referral,best pads,698,0.89,260,24
+2024-04-25,Contact,Referral,best pads,244,0.46,248,46
+2024-04-26,Blog,Organic,best pads,970,0.21,440,37
+2024-04-27,Product,Social,best pads,787,0.37,95,14
+2024-04-28,Home,Organic,buy cricket bat,381,0.78,454,20
+2024-04-29,Blog,Social,fitness guide,219,0.81,141,34
+2024-04-30,Blog,Organic,marketing strategy,570,0.74,42,45
+2024-05-01,Landing Page,Social,seo tips,512,0.28,422,13
+2024-05-02,Contact,Organic,fitness guide,89,0.76,449,35
+2024-05-03,Product,Referral,best pads,586,0.84,115,11
+2024-05-04,Home,Direct,fitness guide,310,0.62,263,16
+2024-05-05,Landing Page,Organic,marketing strategy,444,0.86,119,38
+2024-05-06,Contact,Social,seo tips,275,0.78,343,8
+2024-05-07,Landing Page,Referral,seo tips,173,0.67,83,34
+2024-05-08,Contact,Organic,marketing strategy,87,0.6,41,12
+2024-05-09,Contact,Organic,marketing strategy,377,0.44,238,14
+2024-05-10,Product,Referral,best pads,300,0.31,491,17
+2024-05-11,Contact,Organic,seo tips,950,0.62,43,32
+2024-05-12,Landing Page,Direct,fitness guide,225,0.42,150,5
+2024-05-13,Contact,Organic,buy cricket bat,651,0.81,447,26
+2024-05-14,Product,Direct,buy cricket bat,963,0.9,466,22
+2024-05-15,Product,Direct,marketing strategy,503,0.73,406,26
+2024-05-16,Landing Page,Referral,best pads,86,0.26,49,33
+2024-05-17,Blog,Organic,buy cricket bat,365,0.4,104,45
+2024-05-18,Blog,Referral,seo tips,737,0.28,429,37
+2024-05-19,Contact,Organic,marketing strategy,845,0.66,272,13
+2024-05-20,Home,Organic,fitness guide,642,0.74,252,35
+2024-05-21,Contact,Social,marketing strategy,163,0.85,99,7
+2024-05-22,Landing Page,Organic,fitness guide,89,0.51,341,34
+2024-05-23,Landing Page,Referral,marketing strategy,350,0.83,240,18
+2024-05-24,Landing Page,Direct,marketing strategy,273,0.81,130,29
+2024-05-25,Landing Page,Organic,marketing strategy,367,0.42,215,13
+2024-05-26,Landing Page,Social,fitness guide,398,0.81,161,19
+2024-05-27,Product,Referral,fitness guide,164,0.46,140,48
+2024-05-28,Blog,Organic,marketing strategy,747,0.41,410,24
+2024-05-29,Landing Page,Referral,buy cricket bat,372,0.65,161,39
+2024-05-30,Home,Social,best pads,617,0.43,49,23
+2024-05-31,Home,Social,best pads,89,0.64,423,13
+2024-06-01,Home,Referral,best pads,915,0.63,53,25
+2024-06-02,Home,Organic,fitness guide,89,0.59,256,37
+2024-06-03,Product,Direct,fitness guide,908,0.47,183,22
+2024-06-04,Home,Social,buy cricket bat,798,0.58,322,21
+2024-06-05,Landing Page,Organic,best pads,338,0.62,259,47
+2024-06-06,Contact,Organic,best pads,311,0.58,498,18
+2024-06-07,Home,Direct,marketing strategy,265,0.51,339,45
+2024-06-08,Product,Social,fitness guide,196,0.21,388,2
+2024-06-09,Product,Social,best pads,385,0.61,434,41
+2024-06-10,Home,Organic,buy cricket bat,217,0.32,231,18
+2024-06-11,Contact,Organic,buy cricket bat,141,0.65,67,8
+2024-06-12,Home,Direct,best pads,402,0.73,459,27
+2024-06-13,Product,Direct,fitness guide,620,0.55,289,19
+2024-06-14,Blog,Social,buy cricket bat,620,0.58,217,44
+2024-06-15,Landing Page,Referral,marketing strategy,865,0.87,86,6
+2024-06-16,Product,Social,buy cricket bat,730,0.79,458,13
+2024-06-17,Home,Organic,seo tips,830,0.84,49,8
+2024-06-18,Landing Page,Social,seo tips,412,0.77,302,18
+2024-06-19,Home,Referral,fitness guide,606,0.28,148,46
+2024-06-20,Home,Direct,best pads,394,0.3,100,13
+2024-06-21,Blog,Referral,fitness guide,742,0.57,33,37
+2024-06-22,Landing Page,Referral,fitness guide,219,0.37,250,35
+2024-06-23,Landing Page,Referral,fitness guide,405,0.53,43,39
+2024-06-24,Blog,Direct,fitness guide,240,0.48,32,16
+2024-06-25,Product,Referral,marketing strategy,716,0.58,245,29
+2024-06-26,Home,Referral,marketing strategy,471,0.72,258,8
+2024-06-27,Contact,Referral,buy cricket bat,749,0.7,365,32
+2024-06-28,Home,Organic,seo tips,56,0.56,215,24
+2024-06-29,Home,Referral,fitness guide,182,0.78,84,13
+2024-06-30,Product,Direct,buy cricket bat,796,0.5,417,10
+2024-07-01,Home,Referral,seo tips,606,0.83,405,34
+2024-07-02,Blog,Referral,best pads,875,0.25,283,40
+2024-07-03,Blog,Direct,marketing strategy,810,0.87,53,13
+2024-07-04,Landing Page,Referral,seo tips,80,0.66,191,29
+2024-07-05,Contact,Direct,best pads,584,0.47,187,40
+2024-07-06,Home,Referral,seo tips,475,0.34,111,3
+2024-07-07,Home,Direct,marketing strategy,443,0.54,432,3
+2024-07-08,Product,Referral,marketing strategy,721,0.34,188,27
+2024-07-09,Blog,Referral,buy cricket bat,412,0.32,217,7
+2024-07-10,Contact,Organic,fitness guide,486,0.63,89,1
+2024-07-11,Landing Page,Organic,seo tips,719,0.57,432,40
+2024-07-12,Blog,Referral,seo tips,600,0.67,334,45
+2024-07-13,Landing Page,Referral,best pads,976,0.85,348,21
+2024-07-14,Product,Social,marketing strategy,131,0.57,395,40
+2024-07-15,Product,Direct,seo tips,405,0.61,240,15
+2024-07-16,Home,Social,marketing strategy,307,0.26,435,28
+2024-07-17,Contact,Organic,seo tips,767,0.7,181,48
+2024-07-18,Landing Page,Organic,buy cricket bat,638,0.48,138,47
+2024-07-19,Blog,Organic,fitness guide,573,0.88,105,29
+2024-07-20,Product,Organic,seo tips,344,0.78,59,11
+2024-07-21,Home,Referral,marketing strategy,273,0.57,343,34
+2024-07-22,Home,Organic,buy cricket bat,574,0.29,146,10
+2024-07-23,Landing Page,Referral,seo tips,95,0.8,444,45
+2024-07-24,Product,Referral,best pads,716,0.76,385,49
+2024-07-25,Contact,Organic,fitness guide,162,0.33,221,20
+2024-07-26,Product,Organic,seo tips,282,0.41,48,20
+2024-07-27,Landing Page,Direct,buy cricket bat,66,0.76,461,4
+2024-07-28,Landing Page,Social,best pads,409,0.33,202,47
+2024-07-29,Product,Organic,buy cricket bat,272,0.84,257,19
+2024-07-30,Landing Page,Direct,buy cricket bat,915,0.5,379,36
+2024-07-31,Product,Direct,best pads,749,0.26,212,2
+2024-08-01,Blog,Social,buy cricket bat,497,0.77,142,43
+2024-08-02,Product,Referral,best pads,905,0.46,212,32
+2024-08-03,Product,Organic,seo tips,414,0.57,175,8
+2024-08-04,Landing Page,Social,best pads,724,0.28,348,8
+2024-08-05,Landing Page,Organic,best pads,375,0.2,145,3
+2024-08-06,Home,Direct,fitness guide,516,0.65,142,34
+2024-08-07,Home,Direct,best pads,463,0.56,280,16
+2024-08-08,Blog,Referral,best pads,504,0.62,280,33
+2024-08-09,Home,Direct,seo tips,635,0.76,332,23
+2024-08-10,Product,Direct,fitness guide,282,0.65,488,31
+2024-08-11,Landing Page,Social,marketing strategy,273,0.32,342,0
+2024-08-12,Home,Organic,seo tips,880,0.45,147,7
+2024-08-13,Home,Organic,seo tips,461,0.83,330,44
+2024-08-14,Blog,Social,marketing strategy,621,0.74,190,22
+2024-08-15,Blog,Referral,best pads,384,0.59,430,46
+2024-08-16,Product,Organic,buy cricket bat,271,0.38,227,39
+2024-08-17,Landing Page,Direct,fitness guide,86,0.41,289,11
+2024-08-18,Blog,Organic,buy cricket bat,327,0.71,177,11
+2024-08-19,Home,Direct,marketing strategy,245,0.8,269,45
+2024-08-20,Landing Page,Referral,seo tips,965,0.67,76,46
+2024-08-21,Landing Page,Social,seo tips,913,0.77,428,14
+2024-08-22,Home,Organic,fitness guide,533,0.74,227,40
+2024-08-23,Blog,Social,seo tips,291,0.3,76,18
+2024-08-24,Home,Organic,seo tips,373,0.5,107,25
+2024-08-25,Landing Page,Direct,fitness guide,780,0.31,153,28
+2024-08-26,Contact,Social,fitness guide,241,0.36,104,21
+2024-08-27,Contact,Organic,marketing strategy,66,0.81,388,39
+2024-08-28,Product,Direct,seo tips,573,0.53,166,20
+2024-08-29,Home,Social,seo tips,967,0.57,119,37
+2024-08-30,Home,Social,marketing strategy,450,0.32,429,19
+2024-08-31,Product,Organic,best pads,955,0.42,354,28
+2024-09-01,Product,Organic,best pads,935,0.36,90,3
+2024-09-02,Product,Organic,best pads,754,0.34,167,6
+2024-09-03,Landing Page,Direct,marketing strategy,71,0.65,79,27
+2024-09-04,Home,Organic,seo tips,523,0.38,288,27
+2024-09-05,Landing Page,Social,marketing strategy,169,0.64,490,3
+2024-09-06,Product,Social,marketing strategy,259,0.24,136,21
+2024-09-07,Home,Organic,best pads,355,0.3,142,11
+2024-09-08,Landing Page,Organic,buy cricket bat,319,0.39,379,44
+2024-09-09,Landing Page,Referral,seo tips,753,0.62,283,2
+2024-09-10,Product,Social,best pads,736,0.67,147,21
+2024-09-11,Home,Direct,buy cricket bat,334,0.51,227,43
+2024-09-12,Product,Referral,buy cricket bat,765,0.51,366,1
+2024-09-13,Home,Organic,fitness guide,725,0.71,394,23
+2024-09-14,Contact,Organic,seo tips,812,0.21,80,33
+2024-09-15,Blog,Social,buy cricket bat,276,0.44,274,26
+2024-09-16,Blog,Organic,best pads,997,0.77,432,40
+2024-09-17,Blog,Direct,fitness guide,430,0.62,455,0
+2024-09-18,Product,Social,seo tips,509,0.44,64,7
+2024-09-19,Contact,Organic,marketing strategy,56,0.83,331,22
+2024-09-20,Home,Social,best pads,78,0.74,439,37
+2024-09-21,Landing Page,Organic,buy cricket bat,956,0.39,98,5
+2024-09-22,Home,Organic,buy cricket bat,82,0.65,378,21
+2024-09-23,Landing Page,Organic,best pads,695,0.62,349,24
+2024-09-24,Home,Direct,buy cricket bat,928,0.48,450,17
+2024-09-25,Contact,Direct,fitness guide,128,0.46,497,16
+2024-09-26,Landing Page,Social,seo tips,977,0.44,78,11
+2024-09-27,Product,Organic,fitness guide,996,0.63,434,5
+2024-09-28,Home,Organic,buy cricket bat,508,0.51,103,25
+2024-09-29,Home,Direct,marketing strategy,619,0.78,221,26
+2024-09-30,Landing Page,Organic,seo tips,587,0.67,290,7
+2024-10-01,Product,Direct,seo tips,531,0.25,385,18
+2024-10-02,Product,Organic,best pads,479,0.65,99,41
+2024-10-03,Contact,Social,best pads,787,0.39,119,0
+2024-10-04,Product,Organic,marketing strategy,334,0.61,289,28
+2024-10-05,Product,Organic,seo tips,565,0.68,155,44
+2024-10-06,Product,Referral,marketing strategy,148,0.36,260,48
+2024-10-07,Blog,Direct,best pads,446,0.52,324,34
+2024-10-08,Contact,Organic,best pads,538,0.33,448,39
+2024-10-09,Home,Organic,seo tips,88,0.24,158,13
+2024-10-10,Landing Page,Referral,fitness guide,320,0.46,309,34
+2024-10-11,Home,Referral,buy cricket bat,936,0.45,342,47
+2024-10-12,Contact,Direct,best pads,846,0.9,129,44
+2024-10-13,Landing Page,Referral,best pads,206,0.51,355,19
+2024-10-14,Contact,Social,fitness guide,124,0.43,326,48
+2024-10-15,Product,Referral,fitness guide,933,0.61,211,12
+2024-10-16,Landing Page,Social,marketing strategy,849,0.26,203,37
+2024-10-17,Product,Direct,marketing strategy,179,0.87,345,48
+2024-10-18,Home,Direct,buy cricket bat,736,0.64,393,45
+2024-10-19,Home,Direct,buy cricket bat,133,0.73,217,48
+2024-10-20,Landing Page,Direct,seo tips,71,0.32,86,7
+2024-10-21,Landing Page,Direct,marketing strategy,508,0.49,60,42
+2024-10-22,Contact,Social,best pads,588,0.5,113,19
+2024-10-23,Contact,Social,marketing strategy,756,0.78,181,32
+2024-10-24,Product,Direct,best pads,898,0.2,65,25
+2024-10-25,Landing Page,Referral,fitness guide,431,0.41,242,38
+2024-10-26,Home,Organic,marketing strategy,797,0.89,443,20
+2024-10-27,Contact,Direct,fitness guide,489,0.53,437,48
+2024-10-28,Contact,Referral,buy cricket bat,653,0.47,393,41
+2024-10-29,Home,Organic,buy cricket bat,70,0.28,135,42
+2024-10-30,Contact,Direct,seo tips,352,0.88,443,40
+2024-10-31,Product,Direct,marketing strategy,918,0.21,371,8
+2024-11-01,Landing Page,Social,fitness guide,133,0.72,249,23
+2024-11-02,Home,Organic,best pads,823,0.74,420,36
+2024-11-03,Landing Page,Organic,buy cricket bat,708,0.37,192,48
+2024-11-04,Contact,Referral,buy cricket bat,502,0.67,468,40
+2024-11-05,Contact,Social,best pads,436,0.27,249,16
+2024-11-06,Home,Social,fitness guide,556,0.38,299,23
+2024-11-07,Product,Social,fitness guide,306,0.75,149,20
+2024-11-08,Blog,Social,marketing strategy,619,0.81,423,38
+2024-11-09,Home,Organic,marketing strategy,941,0.63,365,40
+2024-11-10,Blog,Organic,seo tips,983,0.55,429,38
+2024-11-11,Blog,Direct,buy cricket bat,576,0.31,211,12
+2024-11-12,Product,Direct,marketing strategy,211,0.24,135,10
+2024-11-13,Blog,Social,fitness guide,212,0.28,246,45
+2024-11-14,Blog,Social,best pads,881,0.36,234,18
+2024-11-15,Product,Social,fitness guide,842,0.44,99,10
+2024-11-16,Blog,Direct,buy cricket bat,841,0.47,73,12
+2024-11-17,Blog,Referral,fitness guide,573,0.44,358,45
+2024-11-18,Blog,Referral,seo tips,835,0.37,330,44
+2024-11-19,Home,Direct,buy cricket bat,320,0.56,257,0
+2024-11-20,Home,Direct,best pads,541,0.78,213,39
+2024-11-21,Home,Direct,seo tips,257,0.4,136,43
+2024-11-22,Product,Direct,buy cricket bat,588,0.86,113,18
+2024-11-23,Contact,Direct,best pads,633,0.81,367,11
+2024-11-24,Blog,Direct,seo tips,109,0.31,279,7
+2024-11-25,Blog,Social,seo tips,479,0.75,392,7
+2024-11-26,Product,Social,buy cricket bat,706,0.6,470,44
+2024-11-27,Blog,Social,marketing strategy,654,0.6,50,11
+2024-11-28,Home,Social,seo tips,358,0.47,225,47
+2024-11-29,Contact,Direct,seo tips,569,0.55,207,32
+2024-11-30,Landing Page,Referral,best pads,640,0.48,446,44
+2024-12-01,Blog,Organic,fitness guide,76,0.58,36,25
+2024-12-02,Home,Direct,buy cricket bat,735,0.64,99,38
+2024-12-03,Landing Page,Organic,buy cricket bat,611,0.67,156,27
+2024-12-04,Contact,Referral,marketing strategy,248,0.57,428,4
+2024-12-05,Landing Page,Social,marketing strategy,436,0.7,495,7
+2024-12-06,Home,Referral,buy cricket bat,398,0.3,189,24
+2024-12-07,Landing Page,Direct,marketing strategy,989,0.35,277,26
+2024-12-08,Product,Social,best pads,742,0.77,232,45
+2024-12-09,Landing Page,Direct,buy cricket bat,585,0.43,177,22
+2024-12-10,Blog,Social,marketing strategy,877,0.22,172,29
+2024-12-11,Blog,Organic,buy cricket bat,427,0.31,461,44
+2024-12-12,Product,Organic,fitness guide,948,0.36,228,46
+2024-12-13,Home,Organic,seo tips,965,0.87,434,22
+2024-12-14,Blog,Referral,buy cricket bat,607,0.6,455,48
+2024-12-15,Contact,Direct,seo tips,576,0.85,183,46
+2024-12-16,Blog,Referral,marketing strategy,202,0.6,405,19
+2024-12-17,Blog,Organic,seo tips,783,0.54,413,17
+2024-12-18,Home,Direct,buy cricket bat,255,0.42,171,17
+2024-12-19,Landing Page,Organic,fitness guide,504,0.62,342,1
+2024-12-20,Blog,Referral,marketing strategy,322,0.3,194,3
+2024-12-21,Product,Referral,buy cricket bat,943,0.83,343,29
+2024-12-22,Landing Page,Referral,marketing strategy,285,0.78,50,32
+2024-12-23,Contact,Organic,best pads,901,0.42,111,35
+2024-12-24,Home,Direct,seo tips,789,0.87,98,17
+2024-12-25,Contact,Direct,best pads,570,0.78,160,36
+2024-12-26,Landing Page,Organic,buy cricket bat,727,0.67,116,18
+2024-12-27,Landing Page,Direct,fitness guide,993,0.29,247,46
+2024-12-28,Landing Page,Organic,marketing strategy,880,0.53,450,27
+2024-12-29,Contact,Direct,seo tips,775,0.55,334,39
+2024-12-30,Landing Page,Social,marketing strategy,550,0.36,432,19
+2024-12-31,Contact,Social,buy cricket bat,166,0.26,400,48
+2025-01-01,Landing Page,Referral,marketing strategy,435,0.74,374,32
+2025-01-02,Product,Social,seo tips,393,0.29,370,11
+2025-01-03,Landing Page,Social,buy cricket bat,633,0.62,413,14
+2025-01-04,Contact,Social,marketing strategy,444,0.86,425,40
+2025-01-05,Blog,Organic,fitness guide,113,0.81,474,38
+2025-01-06,Landing Page,Social,buy cricket bat,766,0.39,454,1
+2025-01-07,Blog,Social,buy cricket bat,770,0.8,190,28
+2025-01-08,Product,Referral,fitness guide,121,0.2,207,40
+2025-01-09,Home,Social,best pads,838,0.21,146,9
+2025-01-10,Product,Social,seo tips,323,0.62,225,1
+2025-01-11,Landing Page,Direct,best pads,369,0.46,412,10
+2025-01-12,Blog,Referral,marketing strategy,387,0.47,356,12
+2025-01-13,Blog,Referral,fitness guide,415,0.6,115,9
+2025-01-14,Contact,Referral,best pads,544,0.33,318,13
+2025-01-15,Blog,Referral,buy cricket bat,656,0.35,110,17
+2025-01-16,Contact,Referral,marketing strategy,215,0.54,181,8
+2025-01-17,Home,Referral,marketing strategy,593,0.73,90,38
+2025-01-18,Landing Page,Organic,best pads,60,0.63,90,27
+2025-01-19,Contact,Social,best pads,350,0.41,383,2
+2025-01-20,Home,Referral,fitness guide,778,0.5,57,19
+2025-01-21,Blog,Social,seo tips,850,0.32,471,5
+2025-01-22,Blog,Social,best pads,151,0.25,72,26
+2025-01-23,Home,Organic,best pads,474,0.75,198,1
+2025-01-24,Blog,Referral,buy cricket bat,441,0.39,452,28
+2025-01-25,Home,Direct,marketing strategy,828,0.32,115,37
+2025-01-26,Contact,Organic,seo tips,263,0.68,206,2
+2025-01-27,Contact,Direct,buy cricket bat,740,0.63,46,15
+2025-01-28,Home,Social,fitness guide,137,0.64,127,29
+2025-01-29,Contact,Social,fitness guide,602,0.36,483,39
+2025-01-30,Contact,Organic,best pads,450,0.36,227,1
+2025-01-31,Contact,Organic,best pads,637,0.35,127,16
+2025-02-01,Product,Direct,fitness guide,938,0.32,94,40
+2025-02-02,Landing Page,Referral,best pads,95,0.66,359,11
+2025-02-03,Blog,Direct,seo tips,721,0.79,370,34
+2025-02-04,Product,Organic,best pads,512,0.71,34,42
+2025-02-05,Contact,Direct,marketing strategy,641,0.75,31,0
+2025-02-06,Home,Organic,best pads,359,0.48,51,44
+2025-02-07,Contact,Direct,buy cricket bat,135,0.66,141,14
+2025-02-08,Landing Page,Organic,seo tips,141,0.45,86,25
+2025-02-09,Contact,Organic,buy cricket bat,709,0.57,95,36
+2025-02-10,Home,Organic,buy cricket bat,722,0.54,359,20
+2025-02-11,Landing Page,Referral,marketing strategy,763,0.32,127,48
+2025-02-12,Contact,Direct,seo tips,985,0.47,173,30
+2025-02-13,Landing Page,Direct,seo tips,977,0.87,397,24
+2025-02-14,Blog,Direct,seo tips,291,0.37,464,22
+2025-02-15,Blog,Organic,seo tips,914,0.29,154,23
+2025-02-16,Contact,Direct,seo tips,51,0.49,196,37
+2025-02-17,Landing Page,Direct,marketing strategy,274,0.75,115,27
+2025-02-18,Home,Organic,best pads,850,0.61,105,20
+2025-02-19,Contact,Social,buy cricket bat,794,0.68,373,42
+2025-02-20,Blog,Organic,seo tips,975,0.33,453,17
+2025-02-21,Blog,Direct,best pads,978,0.63,323,35
+2025-02-22,Contact,Organic,best pads,638,0.43,473,34
+2025-02-23,Landing Page,Social,buy cricket bat,165,0.78,88,44
+2025-02-24,Blog,Organic,marketing strategy,715,0.64,167,8
+2025-02-25,Landing Page,Direct,fitness guide,967,0.34,128,37
+2025-02-26,Blog,Social,fitness guide,152,0.25,221,29
+2025-02-27,Blog,Referral,best pads,243,0.23,272,43
+2025-02-28,Product,Direct,buy cricket bat,215,0.46,348,33
+2025-03-01,Blog,Social,fitness guide,920,0.39,78,31
+2025-03-02,Home,Social,best pads,139,0.65,477,2
+2025-03-03,Contact,Referral,marketing strategy,735,0.55,61,2
+2025-03-04,Contact,Organic,fitness guide,171,0.39,420,27
+2025-03-05,Landing Page,Organic,best pads,192,0.3,306,43
+2025-03-06,Blog,Direct,best pads,155,0.29,49,14
+2025-03-07,Home,Referral,seo tips,936,0.81,183,40
+2025-03-08,Landing Page,Organic,marketing strategy,477,0.37,412,22
+2025-03-09,Product,Referral,seo tips,354,0.66,97,39
+2025-03-10,Landing Page,Organic,buy cricket bat,921,0.77,395,10
+2025-03-11,Landing Page,Social,seo tips,366,0.63,401,47
+2025-03-12,Blog,Organic,seo tips,684,0.8,243,31
+2025-03-13,Product,Referral,fitness guide,951,0.47,172,35
+2025-03-14,Landing Page,Social,best pads,58,0.87,405,32
+2025-03-15,Home,Social,marketing strategy,823,0.29,261,23
+2025-03-16,Home,Social,seo tips,122,0.27,242,38
+2025-03-17,Contact,Referral,marketing strategy,408,0.66,108,33
+2025-03-18,Product,Direct,seo tips,272,0.86,243,27
+2025-03-19,Product,Direct,buy cricket bat,465,0.77,145,36
+2025-03-20,Contact,Direct,seo tips,602,0.25,121,6
+2025-03-21,Landing Page,Referral,fitness guide,419,0.4,299,3
+2025-03-22,Product,Social,best pads,765,0.85,440,36
+2025-03-23,Home,Direct,buy cricket bat,313,0.38,410,0
+2025-03-24,Home,Referral,seo tips,889,0.75,197,0
+2025-03-25,Blog,Direct,marketing strategy,739,0.78,87,46
+2025-03-26,Product,Organic,buy cricket bat,909,0.55,313,19
+2025-03-27,Landing Page,Direct,buy cricket bat,367,0.47,55,18
+2025-03-28,Contact,Direct,seo tips,133,0.52,398,28
+2025-03-29,Contact,Social,buy cricket bat,367,0.36,476,9
+2025-03-30,Landing Page,Referral,marketing strategy,160,0.82,95,17
+2025-03-31,Blog,Social,buy cricket bat,300,0.52,438,27
+2025-04-01,Contact,Social,marketing strategy,432,0.82,277,34
+2025-04-02,Product,Social,seo tips,56,0.27,283,42
+2025-04-03,Blog,Social,best pads,508,0.89,416,46
+2025-04-04,Product,Social,buy cricket bat,133,0.51,485,30
+2025-04-05,Home,Direct,best pads,257,0.23,73,26
+2025-04-06,Blog,Social,marketing strategy,949,0.23,126,10
+2025-04-07,Contact,Social,buy cricket bat,439,0.72,71,48
+2025-04-08,Blog,Referral,fitness guide,363,0.66,256,48
+2025-04-09,Blog,Organic,best pads,71,0.76,291,37
+2025-04-10,Blog,Direct,buy cricket bat,459,0.27,196,4
+2025-04-11,Blog,Direct,best pads,944,0.22,465,7
+2025-04-12,Product,Direct,buy cricket bat,564,0.56,308,33
+2025-04-13,Home,Social,seo tips,176,0.47,118,47
+2025-04-14,Landing Page,Social,best pads,858,0.52,408,11
+2025-04-15,Blog,Social,fitness guide,749,0.89,207,37
+2025-04-16,Contact,Referral,fitness guide,923,0.88,456,0
+2025-04-17,Blog,Organic,marketing strategy,63,0.86,432,30
+2025-04-18,Contact,Social,buy cricket bat,61,0.75,226,3
+2025-04-19,Product,Organic,best pads,136,0.45,336,48
+2025-04-20,Contact,Referral,marketing strategy,573,0.49,296,44
+2025-04-21,Landing Page,Direct,best pads,958,0.58,297,49
+2025-04-22,Home,Social,buy cricket bat,586,0.78,103,4
+2025-04-23,Contact,Organic,fitness guide,350,0.25,37,29
+2025-04-24,Contact,Organic,seo tips,292,0.5,437,23
+2025-04-25,Home,Social,fitness guide,171,0.26,326,2
+2025-04-26,Landing Page,Direct,marketing strategy,196,0.56,193,10
+2025-04-27,Blog,Direct,seo tips,616,0.83,114,44
+2025-04-28,Contact,Direct,marketing strategy,799,0.75,101,3
+2025-04-29,Home,Referral,buy cricket bat,405,0.36,84,25
+2025-04-30,Product,Organic,seo tips,734,0.88,422,26
+2025-05-01,Home,Organic,marketing strategy,953,0.67,76,45
+2025-05-02,Product,Organic,buy cricket bat,782,0.21,428,42
+2025-05-03,Landing Page,Referral,fitness guide,680,0.38,461,26
+2025-05-04,Blog,Organic,buy cricket bat,358,0.38,267,41
+2025-05-05,Home,Referral,best pads,744,0.25,133,49
+2025-05-06,Contact,Direct,buy cricket bat,337,0.87,239,5
+2025-05-07,Landing Page,Social,buy cricket bat,356,0.53,71,14
+2025-05-08,Home,Organic,best pads,861,0.83,345,29
+2025-05-09,Contact,Organic,marketing strategy,643,0.43,497,41
+2025-05-10,Home,Direct,marketing strategy,963,0.29,483,36
+2025-05-11,Product,Social,buy cricket bat,772,0.53,297,36
+2025-05-12,Home,Referral,best pads,711,0.28,415,41
+2025-05-13,Home,Social,best pads,598,0.54,292,36
+2025-05-14,Home,Direct,fitness guide,401,0.84,365,34
